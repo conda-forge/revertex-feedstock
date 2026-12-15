@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: revertex
-  version: "0.7.0"
+  version: "0.7.1"
   python_min: '3.11'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/revertex-${{ version }}.tar.gz
-  sha256: 9ca22185f662c74f8ef63ad0768610c2c8c994ad6e7b07858b577702d9d69215
+  sha256: a495b92ea56fbae6b4e699da815685684a3733ba49d80612a624976209753cbf
 
 build:
   number: 0
